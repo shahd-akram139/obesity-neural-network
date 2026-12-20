@@ -1,4 +1,3 @@
-# Student Name: شهد اكرم فؤاد رجب عبدالمعطى القاضى
 
 ## Estimation of Obesity Levels Using Neural Networks 
 
